@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electra Cars - Book a Test Drive</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0a0a0a;
+            color: white;
+            min-height: 100vh;
+        }
+        header {
+            background: #0a0a0a;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #222;
+        }
+        header h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #00c6ff;
+            letter-spacing: 2px;
+        }
+        header span {
+            color: white;
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 90vh;
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #0a0a0a 0%, #0d1b2a 100%);
+        }
+        .hero h2 {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .hero h2 span {
+            color: #00c6ff;
+        }
+        .hero p {
+            font-size: 18px;
+            color: #aaa;
+            max-width: 600px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        .cta-button {
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            color: white;
+            border: none;
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 198, 255, 0.3);
+        }
+        .features {
+            display: flex;
+            gap: 30px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .feature-card {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 16px;
+            padding: 30px;
+            width: 200px;
+            text-align: center;
+        }
+        .feature-card .icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        .feature-card h3 {
+            font-size: 14px;
+            color: #00c6ff;
+            font-weight: 600;
+        }
+        .feature-card p {
+            font-size: 12px;
+            color: #666;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>⚡ ELECTRA <span>CARS</span></h1>
+</header>
+
+<div class="hero">
+    <h2>Drive the <span>Future</span><br/>Book Your Test Drive</h2>
+    <p>Experience the next generation of electric vehicles. Chat with our AI assistant to book your test drive in seconds.</p>
+    <button class="cta-button" onclick="document.querySelector('.embeddedMessagingConversationButton')?.click()">
+        💬 Book Test Drive Now
+    </button>
+
+    <div class="features">
+        <div class="feature-card">
+            <div class="icon">🤖</div>
+            <h3>AI Powered</h3>
+            <p>Instant responses 24/7</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">⚡</div>
+            <h3>Electric Fleet</h3>
+            <p>Latest EV models</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📅</div>
+            <h3>Easy Booking</h3>
+            <p>Book in under 2 mins</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📍</div>
+            <h3>Near You</h3>
+            <p>Multiple locations</p>
+        </div>
+    </div>
+</div>
+
+<!-- Salesforce Embedded Chat -->
+<script type='text/javascript'>
+    function initEmbeddedMessaging() {
+        try {
+            embeddedservice_bootstrap.settings.language = 'en_US';
+            embeddedservice_bootstrap.init(
+                '00Dak00000offvF',
+                'Electra_Cars',
+                'https://orgfarm-164d37a2ff.my.site.com/ESWElectraCars1777576497231',
+                {
+                    scrt2URL: 'https://orgfarm-164d37a2ff.my.salesforce-scrt.com'
+                }
+            );
+        } catch (err) {
+            console.error('Error loading Embedded Messaging: ', err);
+        }
+    };
+</script>
+<script type='text/javascript' src='https://orgfarm-164d37a2ff.my.site.com/ESWElectraCars1777576497231/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+</body>
+</html>

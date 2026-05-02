@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSrcTrgtRelationship xmlns="http://soap.sforce.com/2006/04/metadata">
+    <definitionCreationType>System</definitionCreationType>
+    <masterLabel>Vehicle_Model_chunk_SourceRecordId_map_Vehicle_Model_Vehicle_Id_1776673178563</masterLabel>
+    <relationshipCardinality>ManyToOne</relationshipCardinality>
+    <sourceFieldName>Vehicle_Model_chunk__dlm.SourceRecordId__c</sourceFieldName>
+    <targetFieldName>Vehicle_Model__dlm.Vehicle_Id__c</targetFieldName>
+</FieldSrcTrgtRelationship>

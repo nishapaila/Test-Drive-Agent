@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>rel_1776673178563_end__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <externalId>false</externalId>
+    <isFilteringDisabled>false</isFilteringDisabled>
+    <isNameField>false</isNameField>
+    <isSortingDisabled>false</isSortingDisabled>
+    <label>Vehicle_Model_chunk_SourceRecordId_m_rel</label>
+    <referenceTo>Vehicle_Model__dlm</referenceTo>
+    <relationshipLabel>Vehicle_Model_chunk_SourceRecordId_m_rel</relationshipLabel>
+    <relationshipName>rel_1776673178563_end</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

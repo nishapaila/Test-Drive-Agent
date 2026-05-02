@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataSourceObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dataSource>MessagingEventsWhatsAppV2_00Dak00000offvF_7b133eeb_f92b_40db_a77a_d5bce388b39e</dataSource>
+    <externalRecordIdentifier>MessagingEventsWhatsAppV2_00Dak00000offvF_WhatsappEngagement_DD56E0AB</externalRecordIdentifier>
+    <masterLabel>MessagingEventsWhatsAppV2_00Dak00000offvF_WhatsappEngagement_DD56E0AB</masterLabel>
+</DataSourceObject>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BotVersion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>v23</fullName>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>Hey! Want to book a quick test drive? I can set it up in under a minute 🚗
+Just tell me which car you&apos;re interested in, and when you&apos;d like to take it out.</message>
+                <messageIdentifier>27cc59e9-64f1-4ec3-9841-fb3d9ea9f74c</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>7eb549e8-c6ec-4028-8787-4db44e1e2456</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <stepIdentifier>180c9421-86b1-47e7-a7b2-a67fda217279</stepIdentifier>
+            <type>Wait</type>
+        </botSteps>
+        <developerName>Welcome</developerName>
+        <label>Welcome</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>Sorry, it looks like something has gone wrong.</message>
+                <messageIdentifier>3294c7fa-3e27-4c43-8bae-5fa1eb0ce87d</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>47e0479d-6457-4bd6-8d8f-8411205e7ad3</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <stepIdentifier>2951765a-63b1-48af-a1ce-4e9035a8bbdc</stepIdentifier>
+            <type>Wait</type>
+        </botSteps>
+        <developerName>Rich_Content_Error_Handling</developerName>
+        <label>Error Handler</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <botDialogs>
+        <botSteps>
+            <conversationSystemMessage>
+                <type>Transfer</type>
+            </conversationSystemMessage>
+            <stepIdentifier>8fd294a2-21f1-4e19-937b-3882b5527875</stepIdentifier>
+            <type>SystemMessage</type>
+        </botSteps>
+        <developerName>Transfer_To_Agent</developerName>
+        <label>Transfer To Agent</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <conversationSystemDialogs>
+        <dialog>Rich_Content_Error_Handling</dialog>
+        <type>ErrorHandling</type>
+    </conversationSystemDialogs>
+    <conversationVariables>
+        <collectionType>List</collectionType>
+        <dataType>Text</dataType>
+        <developerName>getVehiclesText</developerName>
+        <label>getVehiclesText</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Boolean</dataType>
+        <developerName>is_confirmed</developerName>
+        <label>is_confirmed</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>preferred_time</developerName>
+        <label>preferred_time</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>CustomerPhone</developerName>
+        <label>CustomerPhone</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>VerifiedCustomerId</developerName>
+        <label>Verified Customer Id</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>AgentScriptInternal_next_topic</developerName>
+        <label>Next Topic</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>AgentScriptInternal_agent_instructions</developerName>
+        <label>Agent Instructions</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Boolean</dataType>
+        <developerName>AgentScriptInternal_condition</developerName>
+        <label>Runtime Condition</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>Zip_code</developerName>
+        <label>Zip_code</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Date</dataType>
+        <developerName>Preferred_date</developerName>
+        <label>Preferred_date</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>CustomerName</developerName>
+        <label>CustomerName</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>Vehicle_model</developerName>
+        <label>Vehicle_model</label>
+    </conversationVariables>
+    <entryDialog>Welcome</entryDialog>
+</BotVersion>

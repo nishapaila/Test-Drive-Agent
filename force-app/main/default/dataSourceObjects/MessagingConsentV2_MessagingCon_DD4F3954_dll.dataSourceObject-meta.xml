@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataSourceObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dataSource>MessagingConsentV2_a26d7b84_821a_4179_a9db_60cc0b23e367</dataSource>
+    <externalRecordIdentifier>MessagingConsentV2_MessagingConsent_DD4F3954</externalRecordIdentifier>
+    <masterLabel>MessagingConsentV2_MessagingConsent_DD4F3954</masterLabel>
+</DataSourceObject>

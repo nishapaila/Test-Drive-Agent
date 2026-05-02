@@ -1,0 +1,30 @@
+<apex:page showHeader="false" sidebar="false" 
+standardStylesheets="false">
+    <html>
+    <head>
+        <title>Electra Cars</title>
+    </head>
+    <body>
+        <script type='text/javascript'>
+            function initEmbeddedMessaging() {
+                try {
+                    embeddedservice_bootstrap.settings.language = 'en_US';
+                    embeddedservice_bootstrap.init(
+                        '00Dak00000offvF',
+                        'Electra_Cars',
+                        'https://orgfarm-164d37a2ff.my.site.com/ESWElectraCars1777576497231',
+                        {
+                            scrt2URL: 'https://orgfarm-164d37a2ff.my.salesforce-scrt.com'
+                        }
+                    );
+                } catch (err) {
+                    console.error('Error loading Embedded Messaging: ', err);
+                }
+            };
+        </script>
+        <script type='text/javascript' 
+        src='https://orgfarm-164d37a2ff.my.site.com/ESWElectraCars1777576497231/assets/js/bootstrap.min.js' 
+        onload='initEmbeddedMessaging()'></script>
+    </body>
+    </html>
+</apex:page>

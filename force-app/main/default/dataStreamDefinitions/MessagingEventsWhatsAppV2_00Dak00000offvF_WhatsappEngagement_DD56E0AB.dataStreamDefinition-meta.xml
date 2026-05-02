@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataStreamDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <areHeadersIncludedInFile>false</areHeadersIncludedInFile>
+    <bulkIngest>false</bulkIngest>
+    <creationType>Custom</creationType>
+    <dataConnector>MessagingEventsWhatsAppV2_00Dak00000offvF_7b133eeb_f92b_40db_a77a_d5bce388b39e</dataConnector>
+    <dataConnectorType>IngestApi</dataConnectorType>
+    <dataExtractMethods>FULL_REFRESH</dataExtractMethods>
+    <dataPlatformDataSetItemName>INGESTAPI</dataPlatformDataSetItemName>
+    <dataSource>MessagingEventsWhatsAppV2_00Dak00000offvF_7b133eeb_f92b_40db_a77a_d5bce388b39e</dataSource>
+    <isLimitedToNewFiles>false</isLimitedToNewFiles>
+    <isMissingFileFailure>false</isMissingFileFailure>
+    <masterLabel>MessagingEventsWhatsAppV2_00Dak00000offvF-WhatsappEngagement</masterLabel>
+    <mktDataLakeObject>MessagingEventsWhatsAppV2_00Dak_DD56E0AB__dll</mktDataLakeObject>
+    <mktDataTranObject>MessagingEventsWhatsAppV2_00Dak_DD56E0AB</mktDataTranObject>
+</DataStreamDefinition>

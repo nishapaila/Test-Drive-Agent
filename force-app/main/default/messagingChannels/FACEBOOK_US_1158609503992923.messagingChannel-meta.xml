@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MessagingChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <automatedResponses>
+        <response>Thank you for messaging us! to opt in to reply Yes</response>
+        <type>OptInPrompt</type>
+    </automatedResponses>
+    <automatedResponses>
+        <response>You&apos;ve opted out of receiving messages from us, so we won&apos;t contact you again.</response>
+        <type>OptOutConfirmation</type>
+    </automatedResponses>
+    <automatedResponses>
+        <response>Text STOP to opt out of further messages.</response>
+        <type>HelpResponse</type>
+    </automatedResponses>
+    <automatedResponses>
+        <response>Thanks for opting in and allowing us to send you messages.</response>
+        <type>OptInConfirmation</type>
+    </automatedResponses>
+    <masterLabel>Test Drive To Make It Easy To Buy</masterLabel>
+    <messagingChannelType>Facebook</messagingChannelType>
+    <sessionHandlerFlow>Electra_Omni_Flow</sessionHandlerFlow>
+    <sessionHandlerQueue>Messaging_Queue</sessionHandlerQueue>
+    <sessionHandlerType>Flow</sessionHandlerType>
+</MessagingChannel>
